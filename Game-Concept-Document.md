@@ -8,6 +8,11 @@ Notre jeu s'appelle "PacketPanic"
 
 # Comment se répartissent approximativement les rôles dans votre équipe ? (à choix: programmeur·se, game design, graphisme, son, narration, chef·fe de projet, ergonomie, playtesting, etc.)
 
+*Gilles* : programmation, Design et implementation de l'interface graphique.
+*Emiliano* :
+*Lorenzo* :
+*Ugo* : 
+
 # En 200 mots max, quel est le pitch (actualisé) de votre jeu ?
 
 # Selon le schéma vu lors du premier cours (slide 23), décrivez de manière succinte (100 à 150 mots) comment la matière scientifique que vous prévoyez de gamifier dans votre jeu se répartit entre :
