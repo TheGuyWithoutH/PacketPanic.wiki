@@ -8,10 +8,10 @@ Notre jeu s'appelle "PacketPanic"
 
 # Comment se répartissent approximativement les rôles dans votre équipe ? (à choix: programmeur·se, game design, graphisme, son, narration, chef·fe de projet, ergonomie, playtesting, etc.)
 
-*Gilles* : programmation, Design et implementation de l'interface graphique.
-*Emiliano* :
-*Lorenzo* :
-*Ugo* : 
+Gilles : programmation, Design et implementation de l'interface graphique (GUI). 
+Emiliano : Design graphique des éléments, ambience, son
+Lorenzo : Game level design, narration
+Ugo : programmation du réseau, des niveaux
 
 # En 200 mots max, quel est le pitch (actualisé) de votre jeu ?
 
