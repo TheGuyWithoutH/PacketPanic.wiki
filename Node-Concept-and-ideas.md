@@ -15,3 +15,4 @@ Hardware nodes are nodes that interact with your packet header to help it get to
 * DNS (Domain Name System) : gets your packet and tells you which node is your destination on the network if you give it the right parameters.
 * Logic node : gets your packet and sends it to another node following it's internal logic. this is the main type of node that you have to understand to navigate trough the network. ex: revert node that just sends the packet where it comes from.
 * Filtering node: lets your packet traverse it if a condition is met (like a header, or else).
+* Portal Node: acts like a VPN to teleport you somewhere else, removing the source information (helpful against attackers).
