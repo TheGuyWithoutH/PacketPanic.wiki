@@ -1,6 +1,10 @@
 # Nom du groupe (studio)
 
+Obedient Cat.
+
 # Quel est le titre de votre jeu ?
+
+Notre jeu s'appelle "PacketPanic"
 
 # Comment se répartissent approximativement les rôles dans votre équipe ? (à choix: programmeur·se, game design, graphisme, son, narration, chef·fe de projet, ergonomie, playtesting, etc.)
 
