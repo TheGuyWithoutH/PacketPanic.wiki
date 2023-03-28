@@ -1,0 +1,20 @@
+# Nom du groupe (studio)
+
+# Quel est le titre de votre jeu ?
+
+# Comment se répartissent approximativement les rôles dans votre équipe ? (à choix: programmeur·se, game design, graphisme, son, narration, chef·fe de projet, ergonomie, playtesting, etc.)
+
+# En 200 mots max, quel est le pitch (actualisé) de votre jeu ?
+
+# Selon le schéma vu lors du premier cours (slide 23), décrivez de manière succinte (100 à 150 mots) comment la matière scientifique que vous prévoyez de gamifier dans votre jeu se répartit entre :
+
+- thématisation (le contexte dans lequel prend place le jeu),
+- incorporation (comment la matière scientifique devient mécanique de jeu), et
+- transmission (ce qui est explicitement ou implicitement communiqué aux joueur·se·s).
+- De plus, comment ces connaissances scientifiques seront-elles présentées, ou expliquées ? (Par ex. dans un mode d'emploi, un tutorial, un écran de jeu, un écran de chargement, une interface, une cinématique, etc.)
+
+# En 100 mots environ, décrivez le gameplay (comment se joue votre jeu) et une ou plusieurs mécaniques de votre jeu (ce qu'attend le jeu du joueur ou de la joueuse, quels sont les inputs possibles, comment le jeu les gère, quels feedbacks donne le jeu).
+
+# Quel moteur/plateforme/éditeur de jeu avez-vous choisi et pourquoi ? (Rien ne vous empêche de changer de moteur plus tard.)
+
+# Quel(s) jeu(x) a ou ont inspiré votre démarche ?
