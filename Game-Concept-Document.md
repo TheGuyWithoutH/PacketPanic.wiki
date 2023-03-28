@@ -29,3 +29,7 @@ Notre jeu s'appelle "PacketPanic"
 Godot.
 
 # Quel(s) jeu(x) a ou ont inspiré votre démarche ?
+
+* Bridge simulator : coté build and test
+* MiniMetro : réseau
+* Myst : reverse engineering de l'environement de jeu
