@@ -21,4 +21,6 @@ Notre jeu s'appelle "PacketPanic"
 
 # Quel moteur/plateforme/éditeur de jeu avez-vous choisi et pourquoi ? (Rien ne vous empêche de changer de moteur plus tard.)
 
+Godot.
+
 # Quel(s) jeu(x) a ou ont inspiré votre démarche ?
