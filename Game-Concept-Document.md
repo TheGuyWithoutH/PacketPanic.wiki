@@ -1,6 +1,8 @@
 # Nom du groupe (studio)
 
 Obedient Cat.
+![obedient_cat](https://user-images.githubusercontent.com/45590488/228515332-893eb063-b832-41e8-b75f-4ef21e706e6c.png)
+
 
 # Quel est le titre de votre jeu ?
 
