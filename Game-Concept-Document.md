@@ -29,6 +29,10 @@ Ugo : programmation du réseau, des niveaux
 
 # En 100 mots environ, décrivez le gameplay (comment se joue votre jeu) et une ou plusieurs mécaniques de votre jeu (ce qu'attend le jeu du joueur ou de la joueuse, quels sont les inputs possibles, comment le jeu les gère, quels feedbacks donne le jeu).
 
+Le but du jeu est de concevoir un packet pour qu'il arrive à une destination sur un réseau. Le gameplay est formé en deux phases de jeu qui tournent en boucle, Design du packet à envoyer puis envoi du packet sur le réseau. La partie design demande au joueur d'écrire un morceau de pseudocode dans un éditeur de texte pour définir le comportement du packet avec les noeuds du réseau. Le "script" (Header du packet) évolue au fur et a mesure de la comprehention du réseau et de ses composants par le joueur. Une sorte de documentation archaique est disponible au joueur sous l'éditeur pour l'aider.
+
+Une fois que le joueur a fini, il peut envoyer son packet sur le réseau et le voir se déplacer de noeud en noeud, en espérant atteindre sa destination, et analyser les règles qui dirigent ce réseau. Le goal est de comprendre comment les different noeuds traitent le packet pour les utiliser a son avantage en essayant different packets. Les premiers niveaux servirons a comprendre la syntaxe et l'interaction avec les noeuds, puis des concepts de réseau seront introduits avec des nodes plus complexes et des réseaux plus fournis.
+
 # Quel moteur/plateforme/éditeur de jeu avez-vous choisi et pourquoi ? (Rien ne vous empêche de changer de moteur plus tard.)
 
 Godot.
