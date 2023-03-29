@@ -29,7 +29,9 @@ Ugo : programmation du réseau, des niveaux
 
 
 Notre jeu présentera des concepts simplifiés des protocoles régissant Internet au travers d’analogies. Ainsi, la thématique du réseau est au cœur du jeu, à travers différents niveaux de réseaux, ainsi que par l’interface avec laquelle le joueur interagira qui évoquera les terminaux utilisée par les « administrateurs systèmes » d’Internet pour effectuer des commandes. 
+
 Des connaissances sur les protocoles sont tout d’abord incorporées grâce au fonctionnement des différents « nodes » du réseau par lequel le joueur doit passer, et qu’il devra maîtriser pour atteindre son but. Puis ces connaissances liées aux nodes seront explicités sous forme de paragraphe explicatif à la fin d’un niveau pour illustrer l’analogie avec le monde réel.
+
 Enfin, pour aider l’utilisateur à se repérer dans les commandes possibles, une documentation sera fournie, et contiendra elle aussi des connaissances liées aux réseaux.
 
 
