@@ -20,6 +20,15 @@ Ugo : programmation du réseau, des niveaux
 
 # En 200 mots max, quel est le pitch (actualisé) de votre jeu ?
 
+Avec notre jeu nous voulons gamifier la transmission de données à travers l’internet. Le jeu consiste en la création d’un paquet de données qui doit traverser des parcours plus ou moins compliqués pour transmettre un message à la destination. Il s’agit donc d’un jeu de puzzle, où l’on « code » le paquet de façon qu’il suit un parcours déterminé par le joueur.
+
+Il va y avoir plusieurs niveaux, avec plusieurs éléments qui vont être ajoutés à four et à mesure de façon à représenter les différents éléments de l’internet, de ses protocoles et les complications qui peuvent apparaitre lorsqu’on transmet des données.
+
+Le paquet devra traverser des passages à travers de nœuds différents, inspirés à des éléments réels, comme des passages à travers de VPN ou des nœuds de filtrage. Il faudra surtout passer à travers un nœud DNS, car sinon on ne connaitra même pas l’adresse de destination.
+
+De cette façon on apprend aux joueurs comment les paquets doivent passer par plusieurs étapes et protocoles et comment les nœuds différents interagissent avec le paquet.
+
+
 # Selon le schéma vu lors du premier cours (slide 23), décrivez de manière succinte (100 à 150 mots) comment la matière scientifique que vous prévoyez de gamifier dans votre jeu se répartit entre :
 
 - thématisation (le contexte dans lequel prend place le jeu),
