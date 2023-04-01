@@ -12,7 +12,7 @@ Notre jeu s'appelle "PacketPanic"
 
 Gilles : programmation, Design et implementation de l'interface graphique (GUI). 
 
-Emiliano : Design graphique des éléments, ambience, son
+Emiliano : Design graphique des éléments, ambiance, son
 
 Lorenzo : Game level design, narration
 
@@ -34,7 +34,7 @@ De cette façon on apprend aux joueurs comment les paquets doivent passer par pl
 - thématisation (le contexte dans lequel prend place le jeu),
 - incorporation (comment la matière scientifique devient mécanique de jeu), et
 - transmission (ce qui est explicitement ou implicitement communiqué aux joueur·se·s).
-- De plus, comment ces connaissances scientifiques seront-elles présentées, ou expliquées ? (Par ex. dans un mode d'emploi, un tutorial, un écran de jeu, un écran de chargement, une interface, une cinématique, etc.)
+- De plus, comment ces connaissances scientifiques seront-elles présentées, ou expliquées ? (Par ex. dans un mode d'emploi, un tutoriel, un écran de jeu, un écran de chargement, une interface, une cinématique, etc.)
 
 
 Notre jeu présentera des concepts simplifiés des protocoles régissant Internet au travers d’analogies. Ainsi, la thématique du réseau est au cœur du jeu, à travers différents niveaux de réseaux, ainsi que par l’interface avec laquelle le joueur interagira qui évoquera les terminaux utilisée par les « administrateurs systèmes » d’Internet pour effectuer des commandes. 
@@ -46,16 +46,18 @@ Enfin, pour aider l’utilisateur à se repérer dans les commandes possibles, u
 
 # En 100 mots environ, décrivez le gameplay (comment se joue votre jeu) et une ou plusieurs mécaniques de votre jeu (ce qu'attend le jeu du joueur ou de la joueuse, quels sont les inputs possibles, comment le jeu les gère, quels feedbacks donne le jeu).
 
-Le but du jeu est de concevoir un packet pour qu'il arrive à une destination sur un réseau. Le gameplay est formé en deux phases de jeu qui tournent en boucle, Design du packet à envoyer puis envoi du packet sur le réseau. La partie design demande au joueur d'écrire un morceau de pseudocode dans un éditeur de texte pour définir le comportement du packet avec les noeuds du réseau. Le "script" (Header du packet) évolue au fur et a mesure de la comprehention du réseau et de ses composants par le joueur. Une sorte de documentation archaique est disponible au joueur sous l'éditeur pour l'aider.
+Le but du jeu est de concevoir un packet pour qu'il arrive à une destination sur un réseau. Le gameplay est formé en deux phases de jeu qui tournent en boucle, Design du packet à envoyer puis envoi du packet sur le réseau. La partie design demande au joueur d'écrire un morceau de pseudocode dans un éditeur de texte pour définir le comportement du packet avec les noeuds du réseau. Le "script" (Header du packet) évolue au fur et a mesure de la compréhension du réseau et de ses composants par le joueur. Une sorte de documentation archaique est disponible au joueur sous l'éditeur pour l'aider.
 
-Une fois que le joueur a fini, il peut envoyer son packet sur le réseau et le voir se déplacer de noeud en noeud, en espérant atteindre sa destination, et analyser les règles qui dirigent ce réseau. Le goal est de comprendre comment les different noeuds traitent le packet pour les utiliser a son avantage en essayant different packets. Les premiers niveaux servirons a comprendre la syntaxe et l'interaction avec les noeuds, puis des concepts de réseau seront introduits avec des nodes plus complexes et des réseaux plus fournis.
+Une fois que le joueur a fini, il peut envoyer son paquet sur le réseau et le voir se déplacer de noeud en noeud, en espérant atteindre sa destination, et analyser les règles qui dirigent ce réseau. Le but est de comprendre comment les different noeuds traitent le paquet pour les utiliser a son avantage en essayant different paquets. Les premiers niveaux serviront a comprendre la syntaxe et l'interaction avec les nodes, puis des concepts de réseau seront introduits avec des nodes plus complexes et des réseaux plus fournis.
 
 # Quel moteur/plateforme/éditeur de jeu avez-vous choisi et pourquoi ? (Rien ne vous empêche de changer de moteur plus tard.)
 
-Godot.
+Nous avons choisi de réaliser ce jeu en Godot. Parmi les moteurs de jeu que nous avons eu le temps de rechercher, Godot nous a paru comme étant flexible et relativement simple à exploiter. Nous n'avons pas besoin d'un moteur de jeu particulièrement puissant ou spécialisé, mais nous avons besoin de flexibilité.
 
 # Quel(s) jeu(x) a ou ont inspiré votre démarche ?
 
-* Bridge simulator : coté build and test
-* MiniMetro : réseau
-* Myst : reverse engineering de l'environement de jeu
+3 jeux en particulier ont inspiré la conception de notre jeu. Tout d'abord, Bridge Simulator est un jeux où l'on construit des ponts dans le but de faire traverser des voitures d'un côté à un autre. On conçoit un pont puis on le teste et on change le design si la tâche n'a pas été réussie. C'est le même principe auquel nous pensons pour nos paquets, il faut d'abord concevoir les actions du paquet face aux différents modes puis voir s'il arrive à sa destination, si ce n'est pas le cas il faut recommencer. 
+
+Deuxièmement, Mini Metro est un jeu où l'on conçoit un réseau de métro. Le côté réseau de ce jeu sert comme inspiration au design que nous envisageons pour notre jeu. Donc l'inspiration est purement pour la conception du jeu, pas vraiment pour le gameplay.
+
+Dernièrement, Myst est un jeu où l'on doit résoudre des puzzles et l'histoire du jeu est révélée à travers des sauts temporels. Le joueur doit faire des choix à partir des informations acquises lors de ces sauts. Cela inspire le côté découverte, exploration et "reverse engineering" des différentes mécaniques de notre jeu.
