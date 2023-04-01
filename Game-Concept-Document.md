@@ -22,7 +22,7 @@ Ugo : programmation du réseau, des niveaux
 
 Avec notre jeu nous voulons gamifier la transmission de données à travers l’internet. Le jeu consiste en la création d’un paquet de données qui doit traverser des parcours plus ou moins compliqués pour transmettre un message à la destination. Il s’agit donc d’un jeu de puzzle, où l’on « code » le paquet de façon qu’il suit un parcours déterminé par le joueur.
 
-Il va y avoir plusieurs niveaux, avec plusieurs éléments qui vont être ajoutés à four et à mesure de façon à représenter les différents éléments de l’internet, de ses protocoles et les complications qui peuvent apparaitre lorsqu’on transmet des données.
+Il va y avoir plusieurs niveaux, avec plusieurs éléments qui vont être ajoutés au fur et à mesure de façon à représenter les différents éléments de l’internet, de ses protocoles et les complications qui peuvent apparaitre lorsqu’on transmet des données.
 
 Le paquet devra traverser des passages à travers de nœuds différents, inspirés à des éléments réels, comme des passages à travers de VPN ou des nœuds de filtrage. Il faudra surtout passer à travers un nœud DNS, car sinon on ne connaitra même pas l’adresse de destination.
 
@@ -46,9 +46,9 @@ Enfin, pour aider l’utilisateur à se repérer dans les commandes possibles, u
 
 # En 100 mots environ, décrivez le gameplay (comment se joue votre jeu) et une ou plusieurs mécaniques de votre jeu (ce qu'attend le jeu du joueur ou de la joueuse, quels sont les inputs possibles, comment le jeu les gère, quels feedbacks donne le jeu).
 
-Le but du jeu est de concevoir un packet pour qu'il arrive à une destination sur un réseau. Le gameplay est formé en deux phases de jeu qui tournent en boucle, Design du packet à envoyer puis envoi du packet sur le réseau. La partie design demande au joueur d'écrire un morceau de pseudocode dans un éditeur de texte pour définir le comportement du packet avec les noeuds du réseau. Le "script" (Header du packet) évolue au fur et a mesure de la compréhension du réseau et de ses composants par le joueur. Une sorte de documentation archaique est disponible au joueur sous l'éditeur pour l'aider.
+Le but du jeu est de concevoir un packet pour qu'il arrive à une destination sur un réseau. Le gameplay est formé en deux phases de jeu qui tournent en boucle, Design du packet à envoyer puis envoi du packet sur le réseau. La partie design demande au joueur d'écrire un morceau de pseudocode dans un éditeur de texte pour définir le comportement du packet avec les noeuds du réseau. Le "script" (Header du packet) évolue au fur et a mesure de la compréhension du réseau et de ses composants par le joueur. Une sorte de documentation archaïque est disponible au joueur sous l'éditeur pour l'aider.
 
-Une fois que le joueur a fini, il peut envoyer son paquet sur le réseau et le voir se déplacer de noeud en noeud, en espérant atteindre sa destination, et analyser les règles qui dirigent ce réseau. Le but est de comprendre comment les different noeuds traitent le paquet pour les utiliser a son avantage en essayant different paquets. Les premiers niveaux serviront a comprendre la syntaxe et l'interaction avec les nodes, puis des concepts de réseau seront introduits avec des nodes plus complexes et des réseaux plus fournis.
+Une fois que le joueur a fini, il peut envoyer son paquet sur le réseau et le voir se déplacer de noeud en noeud, en espérant atteindre sa destination, et analyser les règles qui dirigent ce réseau. Le but est de comprendre comment les différents noeuds traitent le paquet pour les utiliser a son avantage en essayant différents paquets. Les premiers niveaux serviront a comprendre la syntaxe et l'interaction avec les nodes, puis des concepts de réseau seront introduits avec des nodes plus complexes et des réseaux plus fournis.
 
 # Quel moteur/plateforme/éditeur de jeu avez-vous choisi et pourquoi ? (Rien ne vous empêche de changer de moteur plus tard.)
 
