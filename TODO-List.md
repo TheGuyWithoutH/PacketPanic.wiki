@@ -5,4 +5,4 @@
 - [ ] definir les nodes 
 - [ ] tuto godot 2D
 - [ ] logo jeu idées
-- [ ] logo obedient cat
+- [x] logo obedient cat
