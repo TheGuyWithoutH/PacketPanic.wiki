@@ -3,6 +3,6 @@
 - [x] finir game concept doc
 - [ ] recherche design chacun 
 - [ ] definir les nodes 
-- [ ] tuto godot 2D
+- [x] tuto godot 2D
 - [ ] logo jeu idées
 - [x] logo obedient cat
